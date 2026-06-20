@@ -28,6 +28,8 @@ app.get('/', (req, res) => {
     res.send('Backend Running')
 })
 
+console.log("Mongo URI exists:", !!process.env.MONGO_URI);
+console.log("Mongo URI starts with:", process.env.MONGO_URI?.substring(0, 30));
 
 app.listen(5000, () => {
     console.log('Server Running On Port 5000')
